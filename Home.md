@@ -15,7 +15,7 @@ this kind.
 Our group is made up of the following students:
 
 * 77900	Luís Santos            ([__*luisfsantos*__](https://github.com/luisfsantos))
-* 5 more, names kept blank for privacy
+* 5 more, names kept blank for privacy **sorta**
 
 ###UML of the Project
 __UML__:  [myDrive](https://github.com/luisfsantos/ES16/blob/master/info/myDrive.png) ![myDrive UML](https://github.com/tecnico-softeng/es16tg_19-project/blob/master/info/myDrive.png)
